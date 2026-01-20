@@ -57,21 +57,9 @@
       height: 100vh;
       z-index: 2;*/
     }
-    /* Uncomment below to add gradient overlay */
-    .hero::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to bottom, transparent, #000);
-    }
+    
 
-    .hero::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at top, #330000, #000);
-      z-index: -1;
-    }
+   
 
     .hero h1 {
       font-size: clamp(3rem, 6vw, 6rem);
@@ -218,6 +206,8 @@
       cursor: pointer;
       transition: background-color 0.3s ease;
       text-decoration: none;
+      margin: 10px;
+      display: inline-block;
 
     }
 
