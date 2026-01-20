@@ -25,7 +25,7 @@
       window.open('*ADD YOU CV HERE*', '_blank');
     }
 
-  //hero fade out on scroll
+  //hero fade out on scroll, uncomment if u know whats ure doing
   /*window.addEventListener("scroll", () => {
   const hero = document.querySelector(".hero");
   hero.style.opacity = 1 - Math.min(window.scrollY / window.innerHeight, 1);
