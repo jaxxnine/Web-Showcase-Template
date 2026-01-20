@@ -19,15 +19,16 @@
     fades.forEach(el => observer.observe(el));
 
 
-    // Show CV button functionality
+    // Open CV in new tab
     function showCV() {
-      window.open('CV/J_CV.pdf', '_blank');
+      // Replace the URL below with the link to your CV
+      window.open('*ADD YOU CV HERE*', '_blank');
     }
 
   //hero fade out on scroll
   /*window.addEventListener("scroll", () => {
   const hero = document.querySelector(".hero");
   hero.style.opacity = 1 - Math.min(window.scrollY / window.innerHeight, 1);
-});*/
+  });*/
 
   

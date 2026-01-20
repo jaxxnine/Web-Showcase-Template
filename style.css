@@ -195,6 +195,7 @@
       font-size: 0.9rem;
     }
 
+    /* ---------- BUTTON STYLE ---------- */
     .allbtn{
       background-color: #8383837e;
       color: rgb(255, 255, 255);
@@ -208,7 +209,6 @@
       text-decoration: none;
       margin: 10px;
       display: inline-block;
-
     }
 
     
